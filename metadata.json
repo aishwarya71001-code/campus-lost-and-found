@@ -1,0 +1,6 @@
+{
+  "name": "CampusFind",
+  "description": "AI-powered smart lost and found management system for college students with semantic text matching, image recognition, location proximity scoring, and secure claim verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
